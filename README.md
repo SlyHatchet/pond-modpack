@@ -27,6 +27,35 @@ must be correct (`client`, `server`, or `both`). Client-only cosmetics
 tagged `both` bloat the server; server-only tools tagged `both` crash thin
 clients. packwiz usually infers it from Modrinth metadata — verify anyway.
 
+### `side` is also the pack builder's contract
+
+The Pond's pack builder (`/pack-builder` on the site) reads this repo and
+treats the three values as three different promises, so an inferred value is
+not good enough:
+
+| `side` | What the site does with it |
+|---|---|
+| `server` | Never reaches a player. |
+| `both` | **Mandatory.** Ships to everyone; not offered as a choice. |
+| `client` | **Offered.** Appears as a row a member ticks, and must have a matching entry in pond-core's `config/client-mods.toml`. |
+
+`client` and the catalogue are reconciled in BOTH directions by
+`pond-core/tests/client-mods.test.ts`, so a `client` mod added here with no
+catalogue entry is a red test rather than an invisible row — and a catalogue
+entry with no mod here is too.
+
+Modrinth's own metadata answers a different question than we are asking. It
+says whether a mod *can* run on a side, so anything with a server companion —
+Jade, AppleSkin, EMI, ModernFix — infers as `both`, which in this repo means
+"everybody gets it, nobody chose it". All four are set to `client` by hand.
+Adding their server halves is a real server change and a separate decision,
+not a side-effect of offering the client mod.
+
+A plain library nobody would ever tick (Fabric API, Cloth Config, YACL) is
+`both`, never `client`. That is what keeps it out of the chooser while
+guaranteeing it is present: the site models requirements only between mods it
+actually offers.
+
 ## Client setup (Prism)
 
 1. New Prism instance: Minecraft 1.21.1 + Fabric 0.19.3.
