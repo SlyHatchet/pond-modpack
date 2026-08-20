@@ -2,7 +2,7 @@ hash-format = "sha256"
 
 [[files]]
 file = "README.md"
-hash = "95d1159f5188d002b5a2eea084e8e493d3266b619fe8919af66842f4f120db65"
+hash = "04698c401753c4cfdd92974356be6d4d9d27fff4184101f93ff6689321ff306f"
 
 [[files]]
 file = "mods/appleskin.pw.toml"
