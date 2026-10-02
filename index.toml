@@ -650,6 +650,11 @@ hash = "860812150cb54f0d9ee1bce7b72798b6cc5f752bb05709f0c60231d054ec281d"
 metafile = true
 
 [[files]]
+file = "mods/trowel.pw.toml"
+hash = "358c974c2b3bb204e3b7af527e32e5939af2261ec5aebb57a87b19a7848f4a05"
+metafile = true
+
+[[files]]
 file = "mods/vanish.pw.toml"
 hash = "a257422cb1c935be2ce8bdbb43885ab0d9c539b403141b63d4287df2e853fc8c"
 metafile = true
