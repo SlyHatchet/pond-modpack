@@ -540,6 +540,11 @@ hash = "51a0eea1834c166d9bed01170f686741863b6e16a49b71d219b69ecbc6206807"
 metafile = true
 
 [[files]]
+file = "mods/secure-crops.pw.toml"
+hash = "5814858300c925c1b27fa1af44c0f04f51636f1d09284d857b3c3704d99c6412"
+metafile = true
+
+[[files]]
 file = "mods/shatterbyte-lib.pw.toml"
 hash = "9c9c2a9cc191c7cce4bb5143f19a5520253333e13d6c9f6ed873dcf63bc56628"
 metafile = true
