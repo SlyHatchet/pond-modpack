@@ -65,6 +65,11 @@ hash = "537f2d2618b32590c75a6bf01040216776abbd9361e2bf6dc4283b491bbdbd51"
 metafile = true
 
 [[files]]
+file = "mods/camerapture.pw.toml"
+hash = "fa0c1c93c221d9a770a9b174a63e18622fa8a895b6573b5b94deb5bb12a25eba"
+metafile = true
+
+[[files]]
 file = "mods/chunky.pw.toml"
 hash = "7fe287ca1bed0ad67f37e62a5816da7b7ae59486102c5e4b7532f0a999444527"
 metafile = true
