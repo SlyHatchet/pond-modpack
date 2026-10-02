@@ -105,6 +105,11 @@ hash = "71d3ba857f8e0f5d3af943a4970193e72037f797ba4540d0f9252637d8ac33ab"
 metafile = true
 
 [[files]]
+file = "mods/collective.pw.toml"
+hash = "b3fb9dc1799ff001381ace1881668b9ecc4d6a0cfde404f9a56d60f5f9578087"
+metafile = true
+
+[[files]]
 file = "mods/comforts.pw.toml"
 hash = "0d10973de4466406d116a7c0d976c7c7830e65510ad06b6c83e72b0310e09ad4"
 metafile = true
@@ -147,6 +152,11 @@ metafile = true
 [[files]]
 file = "mods/disable-end-portals.pw.toml"
 hash = "5325fdd517c3413c584e20bdf6932f2a1148561580e30e8cb77baa590e759c28"
+metafile = true
+
+[[files]]
+file = "mods/dismount-entity.pw.toml"
+hash = "b9873035c13f182d532761c79f725dab0eea830da7f855e1562118084971a37a"
 metafile = true
 
 [[files]]
