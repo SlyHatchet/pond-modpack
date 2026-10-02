@@ -200,11 +200,6 @@ hash = "7b9204de0626ccbcb91201c16427cf5bc70e5990e35fe553d4709794f3b21776"
 metafile = true
 
 [[files]]
-file = "mods/dusty-decorations.pw.toml"
-hash = "df35f6c28037ca9deed9bfdbbddc9a13fe0309a93188cc1695554e57f30585e7"
-metafile = true
-
-[[files]]
 file = "mods/easy-anvils.pw.toml"
 hash = "c03848ab316f8f8e07656e08c675541ce90f0ad729d5b31df336fe8f27a58b3f"
 metafile = true
