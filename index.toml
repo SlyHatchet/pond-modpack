@@ -115,6 +115,11 @@ hash = "5be713e693dce8bfa7d874f289cdec853113a9db1fb0a7458f96a28bff3bbd30"
 metafile = true
 
 [[files]]
+file = "mods/copper-hopper.pw.toml"
+hash = "5fa8498bbd99edca2b682a2dbf9a7526a150ab40c55001eb9550396efe1d4e38"
+metafile = true
+
+[[files]]
 file = "mods/craterlib.pw.toml"
 hash = "323164de19b071d676954834e4293bbb218d6316d6e8465832c5155152caecf2"
 metafile = true
