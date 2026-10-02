@@ -285,6 +285,11 @@ hash = "e589ed2f6596f993f3ec0c5bce5b96c63f0d7f8da5764d6f8156f17d52f09032"
 metafile = true
 
 [[files]]
+file = "mods/htm.pw.toml"
+hash = "d5aa79ce7e056c44c019a276cc64a50d5b3f4be9e71e1e118c5a839e7e33120d"
+metafile = true
+
+[[files]]
 file = "mods/immediatelyfast.pw.toml"
 hash = "a3a9ecc2b89b53f90ed6c2101e24baa9343827134e8f0468826d2e028976e01c"
 metafile = true
