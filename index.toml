@@ -475,6 +475,11 @@ hash = "d80de4bdb63f892a06eeca7f54881020f77a23807454577ab085798941110f81"
 metafile = true
 
 [[files]]
+file = "mods/necronomicon.pw.toml"
+hash = "86273c40f249c787fa897dc09fd0e949284156291293bc25e34c313de9d2edc3"
+metafile = true
+
+[[files]]
 file = "mods/neruina.pw.toml"
 hash = "f37c7f22dc2bba9dc46f8b012501f39aa530a84d28b2b977302d56066dec35fe"
 metafile = true
