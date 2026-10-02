@@ -635,6 +635,11 @@ hash = "1ba707e73aeb490a02399b1449de12dd61c317090a21ae9e59200c5a4b64a1d0"
 metafile = true
 
 [[files]]
+file = "mods/tide.pw.toml"
+hash = "6628a68502f27a97fa378e192472cedba6759aa317f8ef735fd2dbfcfaf45ccd"
+metafile = true
+
+[[files]]
 file = "mods/treechop.pw.toml"
 hash = "5a0280ac06f0ee35cfd7e5234e9d265842dbf91746e2b344e9ec66f1d1e4911a"
 metafile = true
