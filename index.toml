@@ -680,6 +680,11 @@ hash = "ec15f6beff0499d5784e5ca8863f9e2772e8a5f3501d07f471b7b8bdf6655277"
 metafile = true
 
 [[files]]
+file = "mods/xaeros-map-server-utils.pw.toml"
+hash = "546556321bea25fbcd20563052dd86d62be6165c371458d10ee7b909f14e557c"
+metafile = true
+
+[[files]]
 file = "mods/yacl.pw.toml"
 hash = "af20070dd9497817a83162c17b181a0a44f7213ea302d059a81c5aed02d0c877"
 metafile = true
