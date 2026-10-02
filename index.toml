@@ -585,6 +585,11 @@ hash = "510290c5af225092f5b1de78cfc6df4062bf4027db45676e48d7458b37953837"
 metafile = true
 
 [[files]]
+file = "mods/spuds-shops.pw.toml"
+hash = "71a11eab06d7694ac2c6afe680036c694d98289f4ea6adb4c44a0112fd0ac8f4"
+metafile = true
+
+[[files]]
 file = "mods/tab-was-taken.pw.toml"
 hash = "661acc99102a88a35ea321ad78511b378a4c79297dc85521cc9b3353614f1a18"
 metafile = true
