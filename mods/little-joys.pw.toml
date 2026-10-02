@@ -1,0 +1,13 @@
+name = "Little Joys"
+filename = "littlejoys-fabric-1.21.1-21.1.18.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/v0j2ftEp/versions/jTpbiatM/littlejoys-fabric-1.21.1-21.1.18.jar"
+hash-format = "sha512"
+hash = "0ef768ddee6168658980ddedf884c72b0879fa4f810e2d36cc4177362268cc1e54090ecb9337fcb591f06b4bf4caeee2c514ef3d4ab8ecb823387fafb69767b2"
+
+[update]
+[update.modrinth]
+mod-id = "v0j2ftEp"
+version = "jTpbiatM"

@@ -380,6 +380,11 @@ hash = "e10e639f71700a67d7f9b9d747e1685f838d703dadd432464b54e31b26f4742b"
 metafile = true
 
 [[files]]
+file = "mods/little-joys.pw.toml"
+hash = "d1f941d1a55393ce09143756d1f3e6d934983a8bd42c47bf3bbeac2091ce8fcd"
+metafile = true
+
+[[files]]
 file = "mods/luckperms.pw.toml"
 hash = "88b5510e39cdc8ca356d54bc436edc777d5eafc03203a8724784183408fe6792"
 metafile = true
