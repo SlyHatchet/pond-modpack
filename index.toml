@@ -15,6 +15,11 @@ hash = "a59a33a25933106c7faee20528d14bd305e8efcdf069b2b91b8bee7f3b775a18"
 metafile = true
 
 [[files]]
+file = "mods/armor-statues.pw.toml"
+hash = "73b0a6af0d4be59882d8ae1b0edd62e65c35171277cc9b3082331ad4b6c76850"
+metafile = true
+
+[[files]]
 file = "mods/audioplayer.pw.toml"
 hash = "dc3575dab2673b765947da8a87c01464ea77af8fe355fe18579dce514b35be7a"
 metafile = true
@@ -85,6 +90,11 @@ hash = "1d5799cd3b6ea714602c18546b99ba894e7511835b77803304792468fb7ee187"
 metafile = true
 
 [[files]]
+file = "mods/forge-config-api-port.pw.toml"
+hash = "238b3ceb4214a682480ce00eefae5d34efa299ff6ff667e4b2f2ed503c6e76ee"
+metafile = true
+
+[[files]]
 file = "mods/immediatelyfast.pw.toml"
 hash = "a3a9ecc2b89b53f90ed6c2101e24baa9343827134e8f0468826d2e028976e01c"
 metafile = true
@@ -132,6 +142,11 @@ metafile = true
 [[files]]
 file = "mods/placeholder-api.pw.toml"
 hash = "bf0551888bcfaa93ecde7d2b3dc0ef8238e9bdec9285246c81a206c0a529b735"
+metafile = true
+
+[[files]]
+file = "mods/puzzles-lib.pw.toml"
+hash = "9145694a70db8cb75d92f010f9a625ad022a98790cc152b0368b4cca2354c5ae"
 metafile = true
 
 [[files]]
