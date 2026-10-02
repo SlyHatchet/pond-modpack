@@ -95,6 +95,11 @@ hash = "fe84e2227c405bf9b735f01f307a01768784b9d49df82a13ecda3d3b6d198507"
 metafile = true
 
 [[files]]
+file = "mods/clutter.pw.toml"
+hash = "71d3ba857f8e0f5d3af943a4970193e72037f797ba4540d0f9252637d8ac33ab"
+metafile = true
+
+[[files]]
 file = "mods/craterlib.pw.toml"
 hash = "323164de19b071d676954834e4293bbb218d6316d6e8465832c5155152caecf2"
 metafile = true

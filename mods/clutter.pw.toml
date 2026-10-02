@@ -1,0 +1,13 @@
+name = "Clutter"
+filename = "clutter-1.21.1-0.6.7.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/KZAmykow/versions/nUxGmID5/clutter-1.21.1-0.6.7.jar"
+hash-format = "sha512"
+hash = "70c60d2a62186459fa8fbec2c1ba1052c554c0a4603312c7c585b8bf4e16c2ff6f466fcc3c589f47f73b723af4513c0bcc41503a02bab3b68ff2b2f9a817ff02"
+
+[update]
+[update.modrinth]
+mod-id = "KZAmykow"
+version = "nUxGmID5"
