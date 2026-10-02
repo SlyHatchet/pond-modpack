@@ -395,6 +395,11 @@ hash = "88b5510e39cdc8ca356d54bc436edc777d5eafc03203a8724784183408fe6792"
 metafile = true
 
 [[files]]
+file = "mods/macaws-doors.pw.toml"
+hash = "d493b5164056f1de520b7a41873dc86af406089932ee71bab9d1c01e4747a0b5"
+metafile = true
+
+[[files]]
 file = "mods/modernfix.pw.toml"
 hash = "7dd0decf35cae00480f5344297f378fb60e18f5938a32a143ac801e7c522456e"
 metafile = true
