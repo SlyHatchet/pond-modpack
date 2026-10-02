@@ -145,6 +145,11 @@ hash = "2bcdcf72c50d93ef010c8895ad1588baf9181612dcbdd05a2a870ff88bc34649"
 metafile = true
 
 [[files]]
+file = "mods/disable-end-portals.pw.toml"
+hash = "5325fdd517c3413c584e20bdf6932f2a1148561580e30e8cb77baa590e759c28"
+metafile = true
+
+[[files]]
 file = "mods/emi.pw.toml"
 hash = "bfc939958a6d23a40f8c706cc1b895c6be3de1972dfd958a3b40406d0b34fef7"
 metafile = true
