@@ -670,6 +670,11 @@ hash = "695176ca996e639044d0d526cd6c56a95c9897e85e7a8119a2d14a712f755733"
 metafile = true
 
 [[files]]
+file = "mods/universal-perms.pw.toml"
+hash = "79dd28384626b89820724cd38d1b8028af6f547ced56c6783ff078cfb862390e"
+metafile = true
+
+[[files]]
 file = "mods/vanish.pw.toml"
 hash = "a257422cb1c935be2ce8bdbb43885ab0d9c539b403141b63d4287df2e853fc8c"
 metafile = true

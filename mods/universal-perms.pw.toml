@@ -1,0 +1,13 @@
+name = "Universal Perms"
+filename = "UniversalPerms-1.0.6.jar"
+side = "server"
+
+[download]
+url = "https://cdn.modrinth.com/data/GyrkNvLS/versions/CQw1V6ME/UniversalPerms-1.0.6.jar"
+hash-format = "sha512"
+hash = "5e3675875f18f09d3f95a2caa72094eb697c0949c91172e3b2d53ad0852e4aa815b9aeea041e68a9f4c4cb8bade3d015babfe3660c8ef493ba05def98d530e10"
+
+[update]
+[update.modrinth]
+mod-id = "GyrkNvLS"
+version = "CQw1V6ME"
