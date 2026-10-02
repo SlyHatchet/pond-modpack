@@ -350,6 +350,11 @@ hash = "b4d250cb6ee3e120d88d70efdf3abb1436d8b7bc49ce70805836316b58656b8a"
 metafile = true
 
 [[files]]
+file = "mods/jamlib.pw.toml"
+hash = "24d8aa01b4dd63ea4e42bb9ed7fed018a0fb4e271f3f78f2492fb07b757050af"
+metafile = true
+
+[[files]]
 file = "mods/joy-of-painting.pw.toml"
 hash = "9f980de450d5b29d751bb78338b8d8a984deb44308f3d43e1ff9b3238af0e086"
 metafile = true
@@ -517,6 +522,11 @@ metafile = true
 [[files]]
 file = "mods/ribbits.pw.toml"
 hash = "e171a4219a5fce5dedd042ebe9b9a8357788f67bbd23569e072b07ac66cefaee"
+metafile = true
+
+[[files]]
+file = "mods/rightclickharvest.pw.toml"
+hash = "7115961dc4a355e257229fdfdcef5ce8bc1003b015cfaa18e8203fd79b34a860"
 metafile = true
 
 [[files]]
