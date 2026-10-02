@@ -450,6 +450,11 @@ hash = "b448f1666c015c549b850a1c65dcbad296b5bb066420ce4357684c2962442eac"
 metafile = true
 
 [[files]]
+file = "mods/niftycarts.pw.toml"
+hash = "421431bdba887c114dffd4be28fcdc0e6dddbfeadc518f5d02d55b8f3d575ece"
+metafile = true
+
+[[files]]
 file = "mods/ok-zoomer.pw.toml"
 hash = "58029f1f8d3ff8baef41e273399dc84a98c9bf447abaf607b2874038d4423055"
 metafile = true
