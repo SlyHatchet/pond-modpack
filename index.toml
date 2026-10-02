@@ -680,6 +680,16 @@ hash = "a257422cb1c935be2ce8bdbb43885ab0d9c539b403141b63d4287df2e853fc8c"
 metafile = true
 
 [[files]]
+file = "mods/villagersplus.pw.toml"
+hash = "8e0bc7ef4bd79b73e0977809d53775440205eedcad4167c59c9c0d88931e2df9"
+metafile = true
+
+[[files]]
+file = "mods/villagerstradingplus.pw.toml"
+hash = "487a82db2d1fb32e2f8c328f414c74c70ee1cf3fd1cc0f314bde33bbed60e944"
+metafile = true
+
+[[files]]
 file = "mods/voice-chat-interaction.pw.toml"
 hash = "388ad48f4bd97f7391bfcedd485fe5faa2c6ecffd3369dd7d3cbf031b7b04551"
 metafile = true
