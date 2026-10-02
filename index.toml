@@ -325,6 +325,11 @@ hash = "a3a9ecc2b89b53f90ed6c2101e24baa9343827134e8f0468826d2e028976e01c"
 metafile = true
 
 [[files]]
+file = "mods/immersive-aircraft.pw.toml"
+hash = "891d9d37315076b47e192aaee1092acdc882358a19b92f58aefee68cca41bf31"
+metafile = true
+
+[[files]]
 file = "mods/immersive-machinery.pw.toml"
 hash = "c119b935403893e7a64cf09cef2a80a05751f3d419ebeb1149e0351f58bbf9f9"
 metafile = true
