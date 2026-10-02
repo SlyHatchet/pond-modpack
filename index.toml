@@ -205,6 +205,11 @@ hash = "135837201d4c30811971e630e957867397b995e6803ff75754d510bf1b4fe8fc"
 metafile = true
 
 [[files]]
+file = "mods/enderpack.pw.toml"
+hash = "895bd2eda46d42a8103fe610b996103041d73ae4f0fd1b2c3ca07a8cd13a8b90"
+metafile = true
+
+[[files]]
 file = "mods/entityculling.pw.toml"
 hash = "f23a0d6d48cc27e24e8c4cacf9231fe146f82e9ff27c90b2fd96e1de4482e765"
 metafile = true
@@ -282,6 +287,11 @@ metafile = true
 [[files]]
 file = "mods/modernfix.pw.toml"
 hash = "7dd0decf35cae00480f5344297f378fb60e18f5938a32a143ac801e7c522456e"
+metafile = true
+
+[[files]]
+file = "mods/monolib.pw.toml"
+hash = "377670ffbc8e2ffe815328fd683761966cdd37e59ce4d38e11e0687afb9c66a6"
 metafile = true
 
 [[files]]
