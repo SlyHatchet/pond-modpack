@@ -175,6 +175,11 @@ hash = "df35f6c28037ca9deed9bfdbbddc9a13fe0309a93188cc1695554e57f30585e7"
 metafile = true
 
 [[files]]
+file = "mods/easy-anvils.pw.toml"
+hash = "c03848ab316f8f8e07656e08c675541ce90f0ad729d5b31df336fe8f27a58b3f"
+metafile = true
+
+[[files]]
 file = "mods/emi.pw.toml"
 hash = "bfc939958a6d23a40f8c706cc1b895c6be3de1972dfd958a3b40406d0b34fef7"
 metafile = true
