@@ -65,6 +65,11 @@ hash = "d4e5754ace89491be15f81ec923c0a6a7be37a344cc6677a0ce4d013c2d7fbb7"
 metafile = true
 
 [[files]]
+file = "mods/banner-flags.pw.toml"
+hash = "0390390c88ca1f10734bbf70e10b83a3e2b21b13d01d19e0a73811a35891e897"
+metafile = true
+
+[[files]]
 file = "mods/beautify-refabricated.pw.toml"
 hash = "fdd247219e0dbfd147cfd230ab53c7ea2fbfeda33bcf89e8890ed965bf024246"
 metafile = true
