@@ -460,6 +460,11 @@ hash = "e6518e53d3f55ba3f10cd68d9334a9b58fee3228da6ab00d408c4f44fe0423bb"
 metafile = true
 
 [[files]]
+file = "mods/man-of-many-planes.pw.toml"
+hash = "31ad013d419d67f46b882f9a975af88bd07963c2ce2ba47354c0136b8a5e53cf"
+metafile = true
+
+[[files]]
 file = "mods/modernfix.pw.toml"
 hash = "7dd0decf35cae00480f5344297f378fb60e18f5938a32a143ac801e7c522456e"
 metafile = true
