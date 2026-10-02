@@ -120,6 +120,11 @@ hash = "0d10973de4466406d116a7c0d976c7c7830e65510ad06b6c83e72b0310e09ad4"
 metafile = true
 
 [[files]]
+file = "mods/configurable.pw.toml"
+hash = "0d842517b64a166b23f33031a77f93f7159a2d9dc5644633f5dceb7b1ad7882c"
+metafile = true
+
+[[files]]
 file = "mods/connectiblechains.pw.toml"
 hash = "5be713e693dce8bfa7d874f289cdec853113a9db1fb0a7458f96a28bff3bbd30"
 metafile = true
@@ -432,6 +437,11 @@ metafile = true
 [[files]]
 file = "mods/moonlight.pw.toml"
 hash = "d80de4bdb63f892a06eeca7f54881020f77a23807454577ab085798941110f81"
+metafile = true
+
+[[files]]
+file = "mods/neruina.pw.toml"
+hash = "f37c7f22dc2bba9dc46f8b012501f39aa530a84d28b2b977302d56066dec35fe"
 metafile = true
 
 [[files]]
