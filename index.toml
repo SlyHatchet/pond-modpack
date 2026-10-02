@@ -100,6 +100,11 @@ hash = "71d3ba857f8e0f5d3af943a4970193e72037f797ba4540d0f9252637d8ac33ab"
 metafile = true
 
 [[files]]
+file = "mods/comforts.pw.toml"
+hash = "0d10973de4466406d116a7c0d976c7c7830e65510ad06b6c83e72b0310e09ad4"
+metafile = true
+
+[[files]]
 file = "mods/craterlib.pw.toml"
 hash = "323164de19b071d676954834e4293bbb218d6316d6e8465832c5155152caecf2"
 metafile = true
