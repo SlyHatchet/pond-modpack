@@ -185,6 +185,11 @@ hash = "e7a682a577780a52963a998f6941c13cbd75455a65368e9b665c56efca37cbb6"
 metafile = true
 
 [[files]]
+file = "mods/elytra-drag.pw.toml"
+hash = "3f140e1c30c90e87421f5160fbfd7bd732f16f661e72ca0e32123f078ddbc8c9"
+metafile = true
+
+[[files]]
 file = "mods/emi.pw.toml"
 hash = "bfc939958a6d23a40f8c706cc1b895c6be3de1972dfd958a3b40406d0b34fef7"
 metafile = true
