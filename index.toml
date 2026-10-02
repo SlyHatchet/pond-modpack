@@ -5,6 +5,11 @@ file = "README.md"
 hash = "04698c401753c4cfdd92974356be6d4d9d27fff4184101f93ff6689321ff306f"
 
 [[files]]
+file = "mods/amendments.pw.toml"
+hash = "8a4b226a337d0fc9023d56639a0b34ef2adcd178226ef32d663f6fa4d004a9ed"
+metafile = true
+
+[[files]]
 file = "mods/appleskin.pw.toml"
 hash = "a59a33a25933106c7faee20528d14bd305e8efcdf069b2b91b8bee7f3b775a18"
 metafile = true
@@ -112,6 +117,11 @@ metafile = true
 [[files]]
 file = "mods/modernfix.pw.toml"
 hash = "7dd0decf35cae00480f5344297f378fb60e18f5938a32a143ac801e7c522456e"
+metafile = true
+
+[[files]]
+file = "mods/moonlight.pw.toml"
+hash = "d80de4bdb63f892a06eeca7f54881020f77a23807454577ab085798941110f81"
 metafile = true
 
 [[files]]
