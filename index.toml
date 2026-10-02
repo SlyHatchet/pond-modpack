@@ -530,6 +530,11 @@ hash = "7115961dc4a355e257229fdfdcef5ce8bc1003b015cfaa18e8203fd79b34a860"
 metafile = true
 
 [[files]]
+file = "mods/scholar.pw.toml"
+hash = "6fccf890a386596348f4d97914726e87da8e2e46b9e77c5796c85ad3e7efb099"
+metafile = true
+
+[[files]]
 file = "mods/sdlink.pw.toml"
 hash = "51a0eea1834c166d9bed01170f686741863b6e16a49b71d219b69ecbc6206807"
 metafile = true
