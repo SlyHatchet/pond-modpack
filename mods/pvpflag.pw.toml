@@ -1,0 +1,13 @@
+name = "PvP Flag"
+filename = "pvpflag-fabric-2.0.2+1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/8VovaWDa/versions/lG1N1oHR/pvpflag-fabric-2.0.2%2B1.21.1.jar"
+hash-format = "sha512"
+hash = "1022fe7eaf91ed29f6ae513f9123f927d112d49ede76497dab0428d4dd7a0a56ae647f96f7a6136bda3a1ed5edf30c98fa192be1389aefb4e6a0c4b1ebd81e9e"
+
+[update]
+[update.modrinth]
+mod-id = "8VovaWDa"
+version = "lG1N1oHR"
