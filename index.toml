@@ -400,6 +400,11 @@ hash = "e10e639f71700a67d7f9b9d747e1685f838d703dadd432464b54e31b26f4742b"
 metafile = true
 
 [[files]]
+file = "mods/lithostitched.pw.toml"
+hash = "c16c0d408b39eefda69a19a6cced809378ee25fb659625b61cda4f13cb4f18a8"
+metafile = true
+
+[[files]]
 file = "mods/little-joys.pw.toml"
 hash = "d1f941d1a55393ce09143756d1f3e6d934983a8bd42c47bf3bbeac2091ce8fcd"
 metafile = true
@@ -622,6 +627,11 @@ metafile = true
 [[files]]
 file = "mods/tcdcommons.pw.toml"
 hash = "ffa71e1ce188b71291daa8bb67e8094ff7d0ef695add362200591c28e75cf457"
+metafile = true
+
+[[files]]
+file = "mods/tectonic.pw.toml"
+hash = "1ba707e73aeb490a02399b1449de12dd61c317090a21ae9e59200c5a4b64a1d0"
 metafile = true
 
 [[files]]
