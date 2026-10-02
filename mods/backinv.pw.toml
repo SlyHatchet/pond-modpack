@@ -1,0 +1,13 @@
+name = "BackInv"
+filename = "backinv-1.1.0.jar"
+side = "server"
+
+[download]
+url = "https://cdn.modrinth.com/data/V9bB5izm/versions/ZZesaluy/backinv-1.1.0.jar"
+hash-format = "sha512"
+hash = "2bf13480225ff3d376291f6933c152de5c7c7e997ee3260a2e2f1d59c08d1fe6dea4f8c09ed7ccf336b482db46256ebc204c8341f549f560fe87ad2a06d20a47"
+
+[update]
+[update.modrinth]
+mod-id = "V9bB5izm"
+version = "ZZesaluy"
