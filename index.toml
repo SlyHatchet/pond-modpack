@@ -260,6 +260,11 @@ hash = "5f62f54e16fdc97a0fb21b63a563583f85d141772f6aa99f68d40cd654b7dc35"
 metafile = true
 
 [[files]]
+file = "mods/ghost.pw.toml"
+hash = "ff87c2aee44d2ede2744902bc901ffe5d6d23bd83ec12814a0c8cf412b263810"
+metafile = true
+
+[[files]]
 file = "mods/immediatelyfast.pw.toml"
 hash = "a3a9ecc2b89b53f90ed6c2101e24baa9343827134e8f0468826d2e028976e01c"
 metafile = true
