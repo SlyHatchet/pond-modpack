@@ -490,6 +490,11 @@ hash = "1c13286be4f09e25c93ef1640335a951df1dd0f155f6d7a173dfc284831e09c3"
 metafile = true
 
 [[files]]
+file = "mods/polymorph.pw.toml"
+hash = "ad447a2dd2f75a48a4bea59bc2d709a9af427aa7583fede93c8b864a0fe0ac88"
+metafile = true
+
+[[files]]
 file = "mods/puzzles-lib.pw.toml"
 hash = "9145694a70db8cb75d92f010f9a625ad022a98790cc152b0368b4cca2354c5ae"
 metafile = true
