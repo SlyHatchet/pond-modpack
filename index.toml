@@ -265,6 +265,11 @@ hash = "ff87c2aee44d2ede2744902bc901ffe5d6d23bd83ec12814a0c8cf412b263810"
 metafile = true
 
 [[files]]
+file = "mods/grind-enchantments.pw.toml"
+hash = "5570e91816fbb84b2f935e69cba0c57b9c3d79c99ebdd50458329b6db739cc38"
+metafile = true
+
+[[files]]
 file = "mods/immediatelyfast.pw.toml"
 hash = "a3a9ecc2b89b53f90ed6c2101e24baa9343827134e8f0468826d2e028976e01c"
 metafile = true
