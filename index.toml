@@ -540,6 +540,11 @@ hash = "bd295880f772a64e6a2b89f3d6e31250295d4fa3bcc1f81f9848c57445ae7a2b"
 metafile = true
 
 [[files]]
+file = "mods/replanting-crops.pw.toml"
+hash = "2f053455b6c754937c4b7806c052df1818a7419875925acbaf99d3ca17b2487b"
+metafile = true
+
+[[files]]
 file = "mods/resourceful-lib.pw.toml"
 hash = "d3f633dd12cd039a4e58dd398d1c80a324b0d78b9da5b3972b69640bfed211ed"
 metafile = true
