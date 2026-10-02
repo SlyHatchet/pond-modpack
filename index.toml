@@ -240,6 +240,11 @@ hash = "4f7bf8d60ef81f12471455f634bde52cc5a8c845250845b4519ad44ea46e61a6"
 metafile = true
 
 [[files]]
+file = "mods/faewulf-itemrename.pw.toml"
+hash = "b79d00d35b5cb3d4c2edc5e3f29cf9e70e5921de2ead8d046c11b7a786440535"
+metafile = true
+
+[[files]]
 file = "mods/fairy-lights-fabric.pw.toml"
 hash = "d6819624c02f3640410db46fbce794817d22c1e921d02c8e452be0a42cbee10e"
 metafile = true
