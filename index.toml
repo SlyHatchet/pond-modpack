@@ -305,6 +305,11 @@ hash = "c119b935403893e7a64cf09cef2a80a05751f3d419ebeb1149e0351f58bbf9f9"
 metafile = true
 
 [[files]]
+file = "mods/immersive-melodies.pw.toml"
+hash = "39f258a2027146d13c1f07eb5d845c2595a48389e527dc1405eb4551f85cd5a8"
+metafile = true
+
+[[files]]
 file = "mods/jade.pw.toml"
 hash = "b4d250cb6ee3e120d88d70efdf3abb1436d8b7bc49ce70805836316b58656b8a"
 metafile = true
