@@ -160,6 +160,11 @@ hash = "b9873035c13f182d532761c79f725dab0eea830da7f855e1562118084971a37a"
 metafile = true
 
 [[files]]
+file = "mods/double-doors.pw.toml"
+hash = "74b8421247829ed556f1e753ba89dfa7f6d9dfd546d5ca588d8a540ff6ec50f1"
+metafile = true
+
+[[files]]
 file = "mods/emi.pw.toml"
 hash = "bfc939958a6d23a40f8c706cc1b895c6be3de1972dfd958a3b40406d0b34fef7"
 metafile = true
