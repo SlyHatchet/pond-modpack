@@ -415,6 +415,11 @@ hash = "c6332a425babd721b8a893f201c3ccd714d615083ef13b99953fa2439bd5b285"
 metafile = true
 
 [[files]]
+file = "mods/maintenancemode.pw.toml"
+hash = "e6518e53d3f55ba3f10cd68d9334a9b58fee3228da6ab00d408c4f44fe0423bb"
+metafile = true
+
+[[files]]
 file = "mods/modernfix.pw.toml"
 hash = "7dd0decf35cae00480f5344297f378fb60e18f5938a32a143ac801e7c522456e"
 metafile = true
