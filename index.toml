@@ -340,6 +340,11 @@ hash = "9f980de450d5b29d751bb78338b8d8a984deb44308f3d43e1ff9b3238af0e086"
 metafile = true
 
 [[files]]
+file = "mods/just-mob-heads.pw.toml"
+hash = "0cae3cd475ddc2a545109508dccee7ffc3a7ca7b969b06644518b3a3a569f4e1"
+metafile = true
+
+[[files]]
 file = "mods/krypton.pw.toml"
 hash = "c4e45594c8d1ab3dacc3b49142f16fb253178dd31d97cc917bf4a4d54f21e081"
 metafile = true
