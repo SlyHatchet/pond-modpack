@@ -1,6 +1,6 @@
 name = "Configurable"
 filename = "configurable-3.5.2+1.21.1-fabric.jar"
-side = "both"
+side = "server"
 
 [download]
 url = "https://cdn.modrinth.com/data/lGffrQ3O/versions/4IO3KqeL/configurable-3.5.2%2B1.21.1-fabric.jar"

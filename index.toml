@@ -121,7 +121,7 @@ metafile = true
 
 [[files]]
 file = "mods/collective.pw.toml"
-hash = "b3fb9dc1799ff001381ace1881668b9ecc4d6a0cfde404f9a56d60f5f9578087"
+hash = "1232ea094a6e2fd8f8fd4e47c446e4d46daed66826adda960120a45142c21b60"
 metafile = true
 
 [[files]]
@@ -131,7 +131,7 @@ metafile = true
 
 [[files]]
 file = "mods/configurable.pw.toml"
-hash = "0d842517b64a166b23f33031a77f93f7159a2d9dc5644633f5dceb7b1ad7882c"
+hash = "f14dd01453d9193bab3c4f966340fdbdc5008363b09a8ae5066f6d9def0e84cc"
 metafile = true
 
 [[files]]
@@ -356,7 +356,7 @@ metafile = true
 
 [[files]]
 file = "mods/jamlib.pw.toml"
-hash = "24d8aa01b4dd63ea4e42bb9ed7fed018a0fb4e271f3f78f2492fb07b757050af"
+hash = "93f3a195c9eb7bd5835f1bff9f902acf4e1d86e86cca4dd091f22be840798bfb"
 metafile = true
 
 [[files]]
@@ -396,7 +396,7 @@ metafile = true
 
 [[files]]
 file = "mods/library-ferret.pw.toml"
-hash = "25f051961343886c2cae61d1f492b4def35cf606967d159ff82aa651237783b2"
+hash = "e5c97f4ce8aeee403a3d149bbb6dccea2f41428c08b462d16473d42082bad2ae"
 metafile = true
 
 [[files]]
@@ -511,7 +511,7 @@ metafile = true
 
 [[files]]
 file = "mods/polymer.pw.toml"
-hash = "1c13286be4f09e25c93ef1640335a951df1dd0f155f6d7a173dfc284831e09c3"
+hash = "98da190eb33a9f81e8f135e755b3c2dea15de442ae29a4959976812a8d880fed"
 metafile = true
 
 [[files]]
