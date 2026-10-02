@@ -300,6 +300,11 @@ hash = "a3a9ecc2b89b53f90ed6c2101e24baa9343827134e8f0468826d2e028976e01c"
 metafile = true
 
 [[files]]
+file = "mods/immersive-machinery.pw.toml"
+hash = "c119b935403893e7a64cf09cef2a80a05751f3d419ebeb1149e0351f58bbf9f9"
+metafile = true
+
+[[files]]
 file = "mods/jade.pw.toml"
 hash = "b4d250cb6ee3e120d88d70efdf3abb1436d8b7bc49ce70805836316b58656b8a"
 metafile = true
