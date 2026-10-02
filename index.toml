@@ -600,6 +600,11 @@ hash = "81b8a1d186cc1685641bef736eadd143fa48909bd50cd7c975ec0d971a25e3ba"
 metafile = true
 
 [[files]]
+file = "mods/supplementaries.pw.toml"
+hash = "100b417ff1e93686ce9ba92c26f292bfebba401d92838ed8ec2dfc5e7567505f"
+metafile = true
+
+[[files]]
 file = "mods/tab-was-taken.pw.toml"
 hash = "661acc99102a88a35ea321ad78511b378a4c79297dc85521cc9b3353614f1a18"
 metafile = true
