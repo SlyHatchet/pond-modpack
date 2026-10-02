@@ -350,6 +350,11 @@ hash = "87e1752da21a76ab4c7f1bdec1fdfbf4545ad7857b17975169b0e932a8ed9e60"
 metafile = true
 
 [[files]]
+file = "mods/kaffees_dual_ride.pw.toml"
+hash = "3aeef2010ee304bbaa83302ae3d2ed5ef749a3c2b9028aaa84a22ed1bc4f3a2e"
+metafile = true
+
+[[files]]
 file = "mods/krypton.pw.toml"
 hash = "c4e45594c8d1ab3dacc3b49142f16fb253178dd31d97cc917bf4a4d54f21e081"
 metafile = true
