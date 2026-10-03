@@ -705,6 +705,11 @@ hash = "100b417ff1e93686ce9ba92c26f292bfebba401d92838ed8ec2dfc5e7567505f"
 metafile = true
 
 [[files]]
+file = "mods/symbol-chat.pw.toml"
+hash = "a1363d140afde24e4327a1e9688667b122470b28a3b0bc923b2c6ac49ca9b850"
+metafile = true
+
+[[files]]
 file = "mods/tab-was-taken.pw.toml"
 hash = "661acc99102a88a35ea321ad78511b378a4c79297dc85521cc9b3353614f1a18"
 metafile = true
