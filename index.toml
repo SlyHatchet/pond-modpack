@@ -180,6 +180,11 @@ hash = "323164de19b071d676954834e4293bbb218d6316d6e8465832c5155152caecf2"
 metafile = true
 
 [[files]]
+file = "mods/cubes-without-borders.pw.toml"
+hash = "1d47132a6fff21117cfb491f09f99ff3ca7c7384ffdee786619cfc13e1c9e88b"
+metafile = true
+
+[[files]]
 file = "mods/debugify.pw.toml"
 hash = "dfb4f7eea39308946f2da968590da7bf1b8af3c01bfdecbb5e059fbded12027f"
 metafile = true
