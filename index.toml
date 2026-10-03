@@ -800,6 +800,11 @@ hash = "fede7c370f50850246dde9c59504703080c92fd2937de3577dc68865ba403342"
 metafile = true
 
 [[files]]
+file = "mods/xaeros-world-map.pw.toml"
+hash = "78fa7a75e38f9c89c3e570efacb6f2469c83946094a6cd820d113ba0546773d0"
+metafile = true
+
+[[files]]
 file = "mods/yacl.pw.toml"
 hash = "af20070dd9497817a83162c17b181a0a44f7213ea302d059a81c5aed02d0c877"
 metafile = true
