@@ -375,6 +375,11 @@ hash = "39f258a2027146d13c1f07eb5d845c2595a48389e527dc1405eb4551f85cd5a8"
 metafile = true
 
 [[files]]
+file = "mods/immersivethunder.pw.toml"
+hash = "f6a6f1a12e5e5df53e15dafb259c9c0a01e7cfd1cb2fa1c234a0b82218cd0fb6"
+metafile = true
+
+[[files]]
 file = "mods/invisible-frames-mod.pw.toml"
 hash = "7e8eed4ab3ce35142e737b580148d1b9c903101dcd431318e73157cc76c5cfda"
 metafile = true
