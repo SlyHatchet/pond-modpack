@@ -795,6 +795,11 @@ hash = "af20070dd9497817a83162c17b181a0a44f7213ea302d059a81c5aed02d0c877"
 metafile = true
 
 [[files]]
+file = "mods/yosbr.pw.toml"
+hash = "6375009bb6144551a31f805b4ec0f43e24c8e72959bc293c9e2bd1d17f2c9af9"
+metafile = true
+
+[[files]]
 file = "mods/yungs-api.pw.toml"
 hash = "b30757f7f10735b8eb53112494685bf9e5934d8df8729472f2827e1aa2197949"
 metafile = true
