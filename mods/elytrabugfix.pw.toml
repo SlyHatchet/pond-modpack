@@ -1,0 +1,18 @@
+name = "elytra Bug Fix"
+filename = "fixelytrabug+1.21-1.1.2.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/lhppmvoe/versions/RmU1tDHh/fixelytrabug%2B1.21-1.1.2.jar"
+hash-format = "sha512"
+hash = "02f2137c51aa3697dcb761635bbf11ecc68d088f7b41e651b8db5010dff965b738ff46ccd92bf9256d0e6b8267bf900686a872e73d454b01f50a0feef5cb505a"
+
+[update]
+[update.modrinth]
+mod-id = "lhppmvoe"
+version = "RmU1tDHh"
+
+[option]
+optional = true
+default = true
+description = "Fixes sprint jumping with an elytra in a 2 block high tunnel."

@@ -245,6 +245,11 @@ hash = "ecc30c21290ac87a732085e16add94a392d4e5dfc0bae5f353975eea51a38a84"
 metafile = true
 
 [[files]]
+file = "mods/elytrabugfix.pw.toml"
+hash = "11acf0df17e0144989d0b357c0d47c5a805bbe3ae496590e8d956ed5a6e87684"
+metafile = true
+
+[[files]]
 file = "mods/emi.pw.toml"
 hash = "bfc939958a6d23a40f8c706cc1b895c6be3de1972dfd958a3b40406d0b34fef7"
 metafile = true
