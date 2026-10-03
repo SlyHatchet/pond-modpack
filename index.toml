@@ -565,6 +565,11 @@ hash = "421431bdba887c114dffd4be28fcdc0e6dddbfeadc518f5d02d55b8f3d575ece"
 metafile = true
 
 [[files]]
+file = "mods/no-chat-reports.pw.toml"
+hash = "400bd1168e49c62e8dbe513effc6f94942e42aacaff505d07b5613dc66b53a87"
+metafile = true
+
+[[files]]
 file = "mods/not-enough-animations.pw.toml"
 hash = "5a210f219c501d14fa05aea7fd499ea929369e3786e228b30944e61590eb844f"
 metafile = true
