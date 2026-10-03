@@ -110,6 +110,11 @@ hash = "8997e6fb05c1be7b8e39a212f92d23f337d564815a33fbd703bf8ac70c940285"
 metafile = true
 
 [[files]]
+file = "mods/chatpatches.pw.toml"
+hash = "cc2a90d1f5eaedb7d916e7a92c82f5e96236fd34d59c0f4b43a4b89a2504066f"
+metafile = true
+
+[[files]]
 file = "mods/chipped.pw.toml"
 hash = "a4d21da45c40e8f1e3b76c9855ea3f1c15736cf2b12475e9de3efd05f8f48a8d"
 metafile = true
