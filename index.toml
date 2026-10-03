@@ -135,6 +135,11 @@ hash = "e5196147e561521c5a3ebaea601191e442d252cc8f0a7be8ba8db136f93c44fe"
 metafile = true
 
 [[files]]
+file = "mods/clientsort.pw.toml"
+hash = "425fa48a6555fc73db4f269015e002402b08bac4659dde5a9710129586afa1a0"
+metafile = true
+
+[[files]]
 file = "mods/cloth-config.pw.toml"
 hash = "446c173c87b7908daee86b0dee89c6b628c77beb7a0bc091ff5252b7c0062080"
 metafile = true
