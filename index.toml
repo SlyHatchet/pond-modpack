@@ -131,7 +131,7 @@ metafile = true
 
 [[files]]
 file = "mods/cicada.pw.toml"
-hash = "e5196147e561521c5a3ebaea601191e442d252cc8f0a7be8ba8db136f93c44fe"
+hash = "3d8c0a244d4d94017d88d5f24e7825e29d07300f41e8ebc17f05dd091c64d674"
 metafile = true
 
 [[files]]
