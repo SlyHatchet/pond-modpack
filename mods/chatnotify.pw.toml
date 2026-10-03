@@ -1,0 +1,18 @@
+name = "Chat Notify"
+filename = "chatnotify-fabric-2.6.9+1.21.1.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/Iudurxl8/versions/pLtuARnM/chatnotify-fabric-2.6.9%2B1.21.1.jar"
+hash-format = "sha512"
+hash = "210e26ba8e8606d4812333a4226184af3459fd34e434153a768935e67c440ba8f9dfb53ca0ab5fa2c8311275a99483afc1f63c7b011cb135521546216801d7ca"
+
+[update]
+[update.modrinth]
+mod-id = "Iudurxl8"
+version = "pLtuARnM"
+
+[option]
+optional = true
+default = true
+description = "Plays a ping sound when your name is mentioned, with options to create custom alerts."
