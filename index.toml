@@ -710,6 +710,11 @@ hash = "81b8a1d186cc1685641bef736eadd143fa48909bd50cd7c975ec0d971a25e3ba"
 metafile = true
 
 [[files]]
+file = "mods/suggestion-tweaker.pw.toml"
+hash = "4d0accd8640018e60bbe7f2345ed6f282f107c13ef00a9448c7f4e1ef227aa52"
+metafile = true
+
+[[files]]
 file = "mods/supplementaries-squared.pw.toml"
 hash = "a7861588c61c1bd59bb96c88c5ab760ce8bd626599d142bee05a21480c0f3dca"
 metafile = true
