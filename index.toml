@@ -111,7 +111,7 @@ metafile = true
 
 [[files]]
 file = "mods/chatpatches.pw.toml"
-hash = "cc2a90d1f5eaedb7d916e7a92c82f5e96236fd34d59c0f4b43a4b89a2504066f"
+hash = "900ac0b78afba1375529725a26ec81d22653227e4a0adeae661df93168f1bb6e"
 metafile = true
 
 [[files]]
