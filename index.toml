@@ -471,7 +471,7 @@ metafile = true
 
 [[files]]
 file = "mods/library-ferret.pw.toml"
-hash = "e5c97f4ce8aeee403a3d149bbb6dccea2f41428c08b462d16473d42082bad2ae"
+hash = "25f051961343886c2cae61d1f492b4def35cf606967d159ff82aa651237783b2"
 metafile = true
 
 [[files]]
