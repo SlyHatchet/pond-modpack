@@ -571,7 +571,7 @@ metafile = true
 
 [[files]]
 file = "mods/no-chat-reports.pw.toml"
-hash = "400bd1168e49c62e8dbe513effc6f94942e42aacaff505d07b5613dc66b53a87"
+hash = "322a868ae6601374afcc9634f73c199e0e98ed42190698f85a9a4547cd29b503"
 metafile = true
 
 [[files]]
