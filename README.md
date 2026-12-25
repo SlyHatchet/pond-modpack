@@ -1,3 +1,5 @@
+AI was used as a tool in the creation of this modpack.
+
 # pond-pack
 
 The Pond's modpack as code, managed with [packwiz](https://packwiz.infra.link/).
